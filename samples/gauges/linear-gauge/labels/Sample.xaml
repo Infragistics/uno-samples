@@ -28,7 +28,7 @@
           Height="80px"
           Width="400px"
           MinimumValue="0"
-          Value="50"
+          Value="55"
           MaximumValue="100"
           Interval="10"
           LabelInterval="10"
