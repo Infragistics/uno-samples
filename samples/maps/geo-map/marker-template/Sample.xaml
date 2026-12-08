@@ -9,6 +9,13 @@
     xmlns:igCharts="using:Infragistics.Controls.Charts"
     xmlns:igMaps="using:Infragistics.Controls.Maps"
     mc:Ignorable="d">
+    <UserControl.Resources>
+      <!-- Each of the most populous countries is drawn as a two-part badge: its ISO code on the
+           accent colour, then its population in short form (1.38B, 326.6M). -->
+      <local:CountryPopulationMarkerTemplate
+          x:Key="CountryPopulationMarkerTemplate"
+          AccentColor="#7d73e6" />
+    </UserControl.Resources>
     <Grid>
       <Grid.RowDefinitions>
         <RowDefinition Height="Auto" />
@@ -34,8 +41,7 @@
                   MarkerCollisionAvoidance="Fade"
                   LatitudeMemberPath="Y"
                   LongitudeMemberPath="X"
-                  MarkerBrush="white"
-                  MarkerOutline="#7d73e6">
+                  MarkerTemplate="{StaticResource CountryPopulationMarkerTemplate}">
                   </igMaps:GeographicSymbolSeries>
               </igMaps:XamGeographicMap.Series>
           </igMaps:XamGeographicMap>
