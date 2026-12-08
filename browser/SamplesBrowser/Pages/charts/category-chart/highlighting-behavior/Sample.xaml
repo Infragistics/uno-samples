@@ -29,7 +29,8 @@
                   PropertyPath="HighlightingBehavior"
                   x:Name="HighlightingBehaviorEditor"
                   Label="Highlighting Behavior: "
-                  PrimitiveValue="DirectlyOver">
+                  PrimitiveValue="DirectlyOver"
+                      EditorWidth="275">
                   </igLayouts:PropertyEditorPropertyDescription>
               </igLayouts:XamPropertyEditorPanel.Properties>
           </igLayouts:XamPropertyEditorPanel>

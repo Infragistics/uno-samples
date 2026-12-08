@@ -1622,11 +1622,6 @@
                                                                   "showLink":  true
                                                               },
                                                               {
-                                                                  "name":  "Binding Shp Points",
-                                                                  "route":  "maps/geo-map/binding-shp-points",
-                                                                  "showLink":  true
-                                                              },
-                                                              {
                                                                   "name":  "Binding Shp Polygons",
                                                                   "route":  "maps/geo-map/binding-shp-polygons",
                                                                   "showLink":  true

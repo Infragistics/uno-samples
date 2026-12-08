@@ -31,6 +31,7 @@
                   Label="Series Type"
                   ShouldOverrideDefaultEditor="true"
                   ValueType="EnumValue"
+                  EditorWidth="300"
                   DropDownNames="{Binding dropDownNames1}"
                   DropDownValues="{Binding dropDownValues1}"
                   PrimitiveValue="Stacked Column Series"

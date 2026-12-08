@@ -40,7 +40,8 @@
                   ValueType="EnumValue"
                   DropDownNames="{Binding dropDownNames1}"
                   DropDownValues="{Binding dropDownValues1}"
-                  PrimitiveValue="SizeChangingAndZoom">
+                  PrimitiveValue="SizeChangingAndZoom"
+                      EditorWidth="225">
                   </igLayouts:PropertyEditorPropertyDescription>
               </igLayouts:XamPropertyEditorPanel.Properties>
           </igLayouts:XamPropertyEditorPanel>

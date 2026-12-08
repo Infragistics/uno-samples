@@ -26,8 +26,8 @@
           x:Name="propertyEditorPanel1">
               <igLayouts:XamPropertyEditorPanel.Properties>
                   <igLayouts:PropertyEditorPropertyDescription
-                  PropertyPath="CalloutsVisible"
-                  x:Name="CalloutsVisible"
+                  PropertyPath="AutoCalloutsVisible"
+                  x:Name="AutoCalloutsVisible"
                   Label="Callouts"
                   ShouldOverrideDefaultEditor="true"
                   ValueType="Boolean"
@@ -81,7 +81,7 @@
           YAxisTitle="TWh"
           YAxisLabelLocation="OutsideRight"
           Thickness="2"
-          CalloutsVisible="true"
+          AutoCalloutsVisible="true"
           CalloutsXMemberPath="Index"
           CalloutsYMemberPath="Value"
           CalloutsLabelMemberPath="Label"
