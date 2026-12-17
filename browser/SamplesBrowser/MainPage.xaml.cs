@@ -43,6 +43,7 @@ public sealed partial class MainPage : Page
     {
         if (_initialized) return;
         _initialized = true;
+        DisableNavigationViewCacheBuildup(NavView);
         NavView.IsEnabled = false;
         try
         {
@@ -64,6 +65,26 @@ public sealed partial class MainPage : Page
             StartupOverlay.Visibility = Visibility.Collapsed;
             NavView.IsEnabled = true;
         }
+    }
+
+    /// <summary>
+    /// Works around an Uno Platform layout loop (seen with Uno.Sdk 7.0.22 on the Win32 desktop host):
+    /// the ItemsRepeater hosts in the NavigationView template keep queuing cache-buildup work that
+    /// invalidates their measure, so the UI thread never goes idle. The full message queue also starves
+    /// input during a window drag, which locks the desktop. A cache length of 0 turns the buildup off;
+    /// the nav menu is small, so realizing only the visible items costs nothing noticeable.
+    /// </summary>
+    private static void DisableNavigationViewCacheBuildup(DependencyObject root)
+    {
+        if (root is ItemsRepeater repeater &&
+            repeater.Name is "MenuItemsHost" or "FooterMenuItemsHost" or "TopNavMenuItemsHost"
+                or "TopNavMenuItemsOverflowHost" or "TopFooterMenuItemsHost")
+        {
+            repeater.VerticalCacheLength = 0;
+            repeater.HorizontalCacheLength = 0;
+        }
+        for (int i = 0; i < VisualTreeHelper.GetChildrenCount(root); i++)
+            DisableNavigationViewCacheBuildup(VisualTreeHelper.GetChild(root, i));
     }
 
     private bool OpenSample(string route, bool embed = false)

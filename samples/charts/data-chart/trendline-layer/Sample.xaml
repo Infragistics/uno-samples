@@ -61,6 +61,7 @@
                   ShowDefaultTooltip="true">
                   </igCharts:LineSeries>
                   <igCharts:TrendLineLayer
+                  TargetSeries="{Binding ElementName=lineSeries1}"
                   x:Name="trendLine1"
                   Title="Logarithmic Trend"
                   UseIndex="true"
@@ -71,6 +72,7 @@
                   </igCharts:TrendLineLayer>
                   <igCharts:TrendLineLayer
                   x:Name="trendLine2"
+                  TargetSeries="{Binding ElementName=lineSeries1}"
                   Title="Cubic Trend"
                   UseIndex="true"
                   TrendLineType="CubicFit"

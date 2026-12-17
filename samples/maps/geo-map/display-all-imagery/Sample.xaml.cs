@@ -13,7 +13,16 @@ namespace Sample;
 public sealed partial class Sample : UserControl, INotifyPropertyChanged
 {
     public string[] dropDownNames1 { get; } = new string[] { "OpenStreetMaps", "WorldStreetMap (ESRI)", "WorldTopographicMap (ESRI)", "WorldImageryMap (ESRI)", "WorldOceansMap (ESRI)", "WorldNationalGeoMap (ESRI)", "WorldTerrainMap (ESRI)", "WorldLightGrayMap (ESRI)", "WorldShadedReliefMap (ESRI)", "WorldPhysicalMap (ESRI)" };
-    public string[] dropDownValues1 { get; } = new string[] { "OpenStreetMaps", "WorldStreetMap", "WorldTopographicMap", "WorldImageryMap", "WorldOceansMap", "WorldNationalGeoMap", "WorldTerrainMap", "WorldLightGrayMap", "WorldShadedReliefMap", "WorldPhysicalMap" };
+    public string[] dropDownValues1 { get; } = new string[] { "OpenStreetMaps",
+        "https://services.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer",
+        "https://services.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer",
+        "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+        "https://services.arcgisonline.com/ArcGIS/rest/services/Ocean_Basemap/MapServer",
+        "https://services.arcgisonline.com/ArcGIS/rest/services/NatGeo_World_Map/MapServer",
+        "https://services.arcgisonline.com/ArcGIS/rest/services/World_Terrain_Base/MapServer",
+        "https://services.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer",
+        "https://services.arcgisonline.com/ArcGIS/rest/services/World_Shaded_Relief/MapServer",
+        "https://services.arcgisonline.com/ArcGIS/rest/services/World_Physical_Map/MapServer" };
 
     public Sample()
     {

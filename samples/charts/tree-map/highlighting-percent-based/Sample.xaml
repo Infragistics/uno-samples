@@ -37,10 +37,10 @@
           HeaderDisplayMode="Auto"
           IsFillScaleLogarithmic="true"
           LabelVerticalAlignment="Top"
-          ParentNodeTopMargin="10"
+          ParentNodeTopMargin="2"
           FillScaleMode="Value"
           TextColor="black"
-          FontSize="25"
+          FontSize="20"
           FontWeight="Bold">
           </igCharts:XamTreemap>
         </Grid>

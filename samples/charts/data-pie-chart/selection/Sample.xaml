@@ -39,7 +39,8 @@
                   PropertyPath="SelectionMode"
                   x:Name="SelectionModeEditor"
                   Label="Selection Mode: "
-                  PrimitiveValue="Brighten">
+                  PrimitiveValue="Brighten"
+                      EditorWidth="250">
                   </igLayouts:PropertyEditorPropertyDescription>
               </igLayouts:XamPropertyEditorPanel.Properties>
           </igLayouts:XamPropertyEditorPanel>

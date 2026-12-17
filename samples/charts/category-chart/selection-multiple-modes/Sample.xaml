@@ -29,13 +29,15 @@
                   PropertyPath="SelectionMode"
                   x:Name="SelectionModeEditor"
                   Label="Selection Mode: "
-                  PrimitiveValue="SelectionColorFill">
+                  PrimitiveValue="SelectionColorFill"
+                      EditorWidth="250">
                   </igLayouts:PropertyEditorPropertyDescription>
                   <igLayouts:PropertyEditorPropertyDescription
                   PropertyPath="SelectionBehavior"
                   x:Name="SelectionBehaviorEditor"
                   Label="Selection Behavior: "
-                  PrimitiveValue="PerSeriesAndDataItemGlobalSingleSelect">
+                  PrimitiveValue="PerSeriesAndDataItemGlobalSingleSelect"
+                      EditorWidth="375">
                   </igLayouts:PropertyEditorPropertyDescription>
               </igLayouts:XamPropertyEditorPanel.Properties>
           </igLayouts:XamPropertyEditorPanel>
