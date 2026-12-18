@@ -40,7 +40,7 @@
           RightMargin="20"
           BottomMargin="0"
           IsWindowSyncedToVisibleRange="false"
-          Title="This Data Chart has multiple Data Annotation Layers bound to data that annotates important events and patterns in stock prices.">
+          Title="Annotate important events and patterns in stock prices.">
               <igCharts:XamDataChart.Axes>
                   <igCharts:CategoryXAxis
                   x:Name="xAxisBottom"

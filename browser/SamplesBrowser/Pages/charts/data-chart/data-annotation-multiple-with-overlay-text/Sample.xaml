@@ -26,7 +26,7 @@
           <igCharts:XamDataChart
           x:Name="chart"
           PlotAreaMarginBottom="50"
-          Title="This sample demonstrates the DataAnnotationSliceLayer with overlay text compared against the value layers in the DataChart.">
+          Title="Overlay text compared against the value layers in the DataChart.">
               <igCharts:XamDataChart.Axes>
                   <igCharts:CategoryXAxis
                   x:Name="xAxis"

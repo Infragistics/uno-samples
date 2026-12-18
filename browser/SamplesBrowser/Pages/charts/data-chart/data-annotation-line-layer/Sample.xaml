@@ -40,7 +40,7 @@
           RightMargin="20"
           BottomMargin="0"
           IsWindowSyncedToVisibleRange="false"
-          Title="The Data Chart demonstrates the DataAnnotationLineLayer bound to data that annotates stock growth and decline patterns.">
+          Title="Annotate stock growth and decline patterns.">
               <igCharts:XamDataChart.Axes>
                   <igCharts:CategoryXAxis
                   x:Name="xAxis"

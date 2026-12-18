@@ -40,7 +40,7 @@
           RightMargin="20"
           BottomMargin="0"
           IsWindowSyncedToVisibleRange="false"
-          Title="Data Chart with DataAnnotationBandLayer bound to data that annotates stock rapid growth">
+          Title="Annotate stock rapid growth">
               <igCharts:XamDataChart.Axes>
                   <igCharts:CategoryXAxis
                   x:Name="xAxisBottom"

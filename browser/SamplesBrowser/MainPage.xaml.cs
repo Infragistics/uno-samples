@@ -37,7 +37,29 @@ public sealed partial class MainPage : Page
     public MainPage()
     {
         this.InitializeComponent();
+#if __ANDROID__
+        // Android draws the app edge-to-edge, under the status and navigation bars. Pad the page
+        // by the system bars so the menu button and the content stay where they can be tapped.
+        Loaded += (_, _) => ApplySystemBarInsets();
+        SizeChanged += (_, _) => ApplySystemBarInsets();
+        Windows.UI.ViewManagement.ApplicationView.GetForCurrentView().VisibleBoundsChanged +=
+            (_, _) => ApplySystemBarInsets();
+#endif
     }
+
+#if __ANDROID__
+    private void ApplySystemBarInsets()
+    {
+        if (XamlRoot is null) return;
+        var visible = Windows.UI.ViewManagement.ApplicationView.GetForCurrentView().VisibleBounds;
+        var size = XamlRoot.Size;
+        RootGrid.Padding = new Thickness(
+            Math.Max(0, visible.Left),
+            Math.Max(0, visible.Top),
+            Math.Max(0, size.Width - visible.Right),
+            Math.Max(0, size.Height - visible.Bottom));
+    }
+#endif
 
     private async void NavView_Loaded(object sender, RoutedEventArgs e)
     {
