@@ -41,6 +41,21 @@ The `browser/SamplesBrowser/` project provides a tree-navigation interface that 
 
 The browser preloads Infragistics assemblies and warms representative controls through construction, layout and rendering behind its startup loading indicator before enabling navigation. Map/dashboard controls are excluded to avoid background/network work. Direct sample links skip the control warmup. Debug output reports component warmup and sample creation/loading times; individual sample data and specialized series can still add first-use work.
 
+### Quick start (no Visual Studio)
+
+With the [.NET 10 SDK](https://dotnet.microsoft.com/download) installed, double-click a launcher at the repository root:
+
+| Launcher | What it does |
+| --- | --- |
+| `run-web.cmd` | Builds the WebAssembly version and opens it in your default browser. Close the window (or press Ctrl+C) to stop the local server. |
+| `run-desktop.cmd` | Builds and opens the Windows desktop version. |
+| `run-android.cmd` | Builds, installs and opens the app on a USB-connected Android phone (USB debugging on) or an emulator. With no device connected it starts an existing emulator, preferring a phone over a tablet. |
+| `run-android.cmd -Apk` | Builds a Release `artifacts\IG-Uno-Samples.apk` to send to a phone and install there, with no Android tools on the receiving side. |
+
+All of them call `scripts/run-browser.ps1 -Platform Web|Desktop|Android` (add `-Release` for a faster-running build). The Web launcher installs the `wasm-tools` workload the first time if it is missing. The Android launcher installs the `android` workload if it is missing. If no Android SDK is found, it installs the SDK and a JDK into `%LOCALAPPDATA%\Android`; an emulator still has to be created in Android Studio.
+
+If you build from the command line yourself, always pass a target framework (`-f net10.0-desktop` or `-f net10.0-browserwasm`): the project also targets Android, so a plain `dotnet build` fails on machines without the Android workload.
+
 ### Running the Browser
 
 1. Only when adding or changing samples, run the ingest script to refresh the browser. For an existing checkout, skip this step:
